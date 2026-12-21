@@ -1,0 +1,25 @@
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyTorch artifacts
+*.pth
+*.pt
+*.ckpt
+
+# Output files and plots
+plots/
+*.json
+
+# Datasets
+data/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE settings
+.vscode/
+.idea/
+.DS_Store
